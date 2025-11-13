@@ -1,0 +1,46 @@
+body{
+    background-image: url('../goku.png');
+    background-color: indigo;
+    background-position: right top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 30%;
+    color: white;
+}
+label{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 10px;
+}
+
+
+h2{
+    font-family: cursive;
+    border-style: dotted;
+    border-radius: 10px;
+    text-align: center;
+    color: goldenrod;
+    background-color: darkmagenta;
+}
+
+fieldset {
+    border: goldenrod 4px solid;
+
+}
+
+#botao{
+    background-color: darkmagenta;
+    color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 5px;
+   
+}
+.primeira input{
+    border-radius: 10px;
+    width: 60%;
+    height: 25px;
+}
+#country{
+    width: 25%;
+    height: 20px;
+}
